@@ -1,0 +1,35 @@
+SMARTTASK - RESULTADO DE PRUEBAS UNITARIAS
+===========================================
+
+Framework: JUnit 5
+Herramienta de ejecución: Maven
+
+PRUEBAS EJECUTADAS
+-------------------
+
+1. testAgregarTarea()
+Resultado: PASSED
+
+2. testListarTareas()
+Resultado: PASSED
+
+3. testMarcarComoCompletada()
+Resultado: PASSED
+
+
+RESUMEN
+-------
+
+Tests run: 3
+Failures: 0
+Errors: 0
+Skipped: 0
+
+Cobertura JaCoCo:
+
+com.smarttask.model: 100%
+com.smarttask.service: 84%
+
+Resultado:
+Las pruebas unitarias fueron ejecutadas correctamente.
+La cobertura de los paquetes model y service supera el mínimo requerido del 80%.
